@@ -1,0 +1,15 @@
+programa
+{
+	funcao inicio()
+	{
+		// Declaração de variável para texto
+		cadeia nomeColaborador
+
+		// Entrada de dados
+		escreva("Digite o nome do colaborador: ")
+		leia(nomeColaborador)
+
+		// Saída formatada
+		escreva("Olá ", nomeColaborador, ", seu turno de 8h na Indústria 4.0 começou. Bom trabalho!\n")
+	}
+}

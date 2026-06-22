@@ -1,0 +1,28 @@
+programa
+{
+	funcao inicio()
+	{
+		inteiro producaoA, producaoB
+
+		// Entrada de dados
+		escreva("Digite a quantidade de peças produzidas pelo Setor A: ")
+		leia(producaoA)
+
+		escreva("Digite a quantidade de peças produzidas pelo Setor B: ")
+		leia(producaoB)
+
+		// Comparação de produtividade
+		se (producaoA > producaoB)
+		{
+			escreva("O Setor A produziu mais peças no dia!\n")
+		}
+		senao se (producaoB > producaoA)
+		{
+			escreva("O Setor B produziu mais peças no dia!\n")
+		}
+		senao
+		{
+			escreva("Empate! Ambos os setores produziram a mesma quantidade.\n")
+		}
+	}
+}

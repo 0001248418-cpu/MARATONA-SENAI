@@ -1,0 +1,25 @@
+programa
+{
+	funcao inicio()
+	{
+		real ruido
+
+		// Entrada de dados
+		escreva("Digite o nível de ruído medido (em dB): ")
+		leia(ruido)
+
+		// Classificação baseada nos limites de tolerância
+		se (ruido <= 85.0)
+		{
+			escreva("Classificação: SEGURA\n")
+		}
+		senao se (ruido <= 100.0)
+		{
+			escreva("Classificação: USO OBRIGATÓRIO DE EPI (Protetor Auricular)\n")
+		}
+		senao
+		{
+			escreva("Classificação: RISCO GRAVE! EVACUAR OU ISOLAR A ÁREA\n")
+		}
+	}
+}

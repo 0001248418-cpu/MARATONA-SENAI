@@ -1,0 +1,28 @@
+programa
+{
+	funcao inicio()
+	{
+		real salarioAtual, novoSalario
+		inteiro tempoCasa
+
+		// Entrada de dados
+		escreva("Digite o salário atual do colaborador (R$): ")
+		leia(salarioAtual)
+
+		escreva("Digite o tempo de casa (em anos completos): ")
+		leia(tempoCasa)
+
+		// Aplicação das regras de reajuste sindical
+		se (tempoCasa < 2)
+		{
+			novoSalario = salarioAtual * 1.05  // 5% de aumento
+		}
+		senao
+		{
+			novoSalario = salarioAtual * 1.10  // 10% de aumento
+		}
+
+		// Saída de dados
+		escreva("O novo salário reajustado é: R$ ", novoSalario, "\n")
+	}
+}

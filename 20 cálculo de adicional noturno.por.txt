@@ -1,0 +1,27 @@
+programa
+{
+	funcao inicio()
+	{
+		real valorHora, valorFinal
+		inteiro periodo
+
+		// Entrada de dados
+		escreva("Digite o valor da hora normal (R$): ")
+		leia(valorHora)
+
+		escreva("Selecione o período (1 - Diurno / 2 - Noturno): ")
+		leia(periodo)
+
+		// Verificação do período para aplicação do adicional
+		se (periodo == 2)
+		{
+			valorFinal = valorHora * 1.20 // 20% de adicional noturno
+			escreva("Período Noturno detectado. Valor da hora com adicional: R$ ", valorFinal, "\n")
+		}
+		senao
+		{
+			valorFinal = valorHora
+			escreva("Período Diurno detectado. Valor da hora normal: R$ ", valorFinal, "\n")
+		}
+	}
+}

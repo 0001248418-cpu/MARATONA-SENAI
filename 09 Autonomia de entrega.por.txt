@@ -1,0 +1,18 @@
+programa
+{
+	funcao inicio()
+	{
+		real distancia, litrosNecessarios
+		const real AUTONOMIA = 12.0
+
+		// Entrada de dados
+		escreva("Digite a distância total da entrega (km): ")
+		leia(distancia)
+
+		// Cálculo do consumo de combustível
+		litrosNecessarios = distancia / AUTONOMIA
+
+		// Saída de dados
+		escreva("Serão necessários ", litrosNecessarios, " litros de diesel para o trajeto.\n")
+	}
+}

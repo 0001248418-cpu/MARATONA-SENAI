@@ -1,0 +1,22 @@
+programa
+{
+	funcao inicio()
+	{
+		inteiro idPeca
+
+		// Entrada de dados
+		escreva("Digite o ID numérico do lote/peça: ")
+		leia(idPeca)
+
+		// A operação de resto da divisão (%) por 2 determina se o número é par ou ímpar
+		se (idPeca % 2 == 0)
+		{
+			escreva("Direcionamento: ESTEIRA ESQUERDA (Lote Par)\n")
+		}
+		senao
+		{
+			escreva("Direcionamento: ESTEIRA DIREITA (Lote Ímpar)\n")
+		}
+	}
+}
+

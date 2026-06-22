@@ -1,0 +1,21 @@
+programa
+{
+	funcao inicio()
+	{
+		real temperatura
+
+		// Entrada de dados
+		escreva("Digite a temperatura atual da caldeira (°C): ")
+		leia(temperatura)
+
+		// Estrutura condicional para segurança do trabalho
+		se (temperatura > 100.0)
+		{
+			escreva("ALERTA: RISCO DE EXPLOSÃO\n")
+		}
+		senao
+		{
+			escreva("Temperatura Estável\n")
+		}
+	}
+}

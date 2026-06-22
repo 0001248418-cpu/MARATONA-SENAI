@@ -1,0 +1,23 @@
+programa
+{
+	funcao inicio()
+	{
+		real pesoCarga
+		const real LIMITE_MAXIMO = 500.0
+
+		// Entrada de dados
+		escreva("Digite o peso da carga atual (kg): ")
+		leia(pesoCarga)
+
+		// Verificação do limite de segurança do elevador
+		se (pesoCarga <= LIMITE_MAXIMO)
+		{
+			escreva("Transporte autorizado. Peso dentro do limite permitido.\n")
+		}
+		senao
+		{
+			real excesso = pesoCarga - LIMITE_MAXIMO
+			escreva("ALERTA: Transporte NÃO realizado! Excesso de peso de ", excesso, " kg.\n")
+		}
+	}
+}

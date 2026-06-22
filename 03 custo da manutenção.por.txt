@@ -1,0 +1,20 @@
+programa
+{
+	funcao inicio()
+	{
+		real valorHora, horasTrabalhadas, valorTotal
+
+		// Entrada de dados
+		escreva("Digite o valor da hora técnica (R$): ")
+		leia(valorHora)
+
+		escreva("Digite a quantidade de horas trabalhadas: ")
+		leia(horasTrabalhadas)
+
+		// Cálculo do custo total
+		valorTotal = valorHora * horasTrabalhadas
+
+		// Saída de dados
+		escreva("Valor total a ser pago pelo serviço: R$ ", valorTotal, "\n")
+	}
+}

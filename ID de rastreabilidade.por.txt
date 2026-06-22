@@ -1,0 +1,21 @@
+programa
+{
+	funcao inicio()
+	{
+		inteiro idPeca, idAnterior, idSucessor
+
+		// Entrada de dados
+		escreva("Digite o ID numérico da peça atual: ")
+		leia(idPeca)
+
+		// Cálculos do antecessor e sucessor
+		idAnterior = idPeca - 1
+		idSucessor = idPeca + 1
+
+		// Saída de dados
+		escreva("Organização da prateleira:\n")
+		escreva("-> Peça Anterior: ID ", idAnterior, "\n")
+		escreva("-> Peça Atual:    ID ", idPeca, "\n")
+		escreva("-> Próxima Peça:  ID ", idSucessor, "\n")
+	}
+}

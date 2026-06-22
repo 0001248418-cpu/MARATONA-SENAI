@@ -1,0 +1,17 @@
+programa
+{
+	funcao inicio()
+	{
+		real medidaMetros, medidaMilimetros
+
+		// Entrada de dados
+		escreva("Digite a medida da peça (em metros): ")
+		leia(medidaMetros)
+
+		// Conversão: 1 metro = 1000 milímetros
+		medidaMilimetros = medidaMetros * 1000
+
+		// Saída de dados
+		escreva("Configuração da máquina: ", medidaMilimetros, " mm\n")
+	}
+}

@@ -1,0 +1,21 @@
+programa
+{
+	funcao inicio()
+	{
+		inteiro idade
+
+		// Entrada de dados
+		escreva("Digite a idade do colaborador: ")
+		leia(idade)
+
+		// Verificação de segurança baseada na norma NR-12
+		se (idade >= 18)
+		{
+			escreva("Operador: Autorizado\n")
+		}
+		senao
+		{
+			escreva("Operador: Não Autorizado (Apenas maiores de 18 anos)\n")
+		}
+	}
+}

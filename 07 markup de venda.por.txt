@@ -1,0 +1,18 @@
+programa
+{
+	funcao inicio()
+	{
+		real precoCusto, precoVenda
+
+		// Entrada de dados
+		escreva("Digite o preço de custo da engrenagem (R$): ")
+		leia(precoCusto)
+
+		// Cálculo: adiciona 15% ao valor de custo
+		precoVenda = precoCusto * 1.15
+
+		// Saída de dados
+		escreva("Para garantir 15% de lucro, venda por: R$ ", precoVenda, "\n")
+	}
+}
+

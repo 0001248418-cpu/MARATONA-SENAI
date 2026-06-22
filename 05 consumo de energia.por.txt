@@ -1,0 +1,23 @@
+programa
+{
+	funcao inicio()
+	{
+		real maq1, maq2, maq3, mediaConsumo
+
+		// Entrada de dados
+		escreva("Digite o consumo da máquina 1 (kWh): ")
+		leia(maq1)
+
+		escreva("Digite o consumo da máquina 2 (kWh): ")
+		leia(maq2)
+
+		escreva("Digite o consumo da máquina 3 (kWh): ")
+		leia(maq3)
+
+		// Cálculo da média aritmética
+		mediaConsumo = (maq1 + maq2 + maq3) / 3
+
+		// Saída de dados
+		escreva("A média de consumo das máquinas é: ", mediaConsumo, " kWh\n")
+	}
+}

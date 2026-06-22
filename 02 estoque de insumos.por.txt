@@ -1,0 +1,20 @@
+programa
+{
+	funcao inicio()
+	{
+		inteiro primeiraRemessa, segundaRemessa, estoqueTotal
+
+		// Entrada de dados
+		escreva("Digite a quantidade da primeira remessa: ")
+		leia(primeiraRemessa)
+
+		escreva("Digite a quantidade da segunda remessa: ")
+		leia(segundaRemessa)
+
+		// Cálculo aritmético
+		estoqueTotal = primeiraRemessa + segundaRemessa
+
+		// Saída de dados
+		escreva("Estoque total disponivel: ", estoqueTotal, " parafusos.\n")
+	}
+}

@@ -1,0 +1,22 @@
+programa
+{
+	funcao inicio()
+	{
+		inteiro quantidadeRefugo
+		const inteiro TOTAL_LOTE = 1000
+
+		// Entrada de dados
+		escreva("Digite a quantidade de peças com defeito (refugo): ")
+		leia(quantidadeRefugo)
+
+		// Verificação do limite de tolerância (5% de 1000 = 50 peças)
+		se (quantidadeRefugo > 50)
+		{
+			escreva("Situação do Lote: REPROVADO (Refugo acima de 5%)\n")
+		}
+		senao
+		{
+			escreva("Situação do Lote: APROVADO\n")
+		}
+	}
+}
